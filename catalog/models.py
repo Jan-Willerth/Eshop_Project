@@ -343,7 +343,7 @@ def generate_invoice_pdf(order):
     p.setFont("DejaVu", 12)
     y = height - 100
     if is_business:
-        p.drawString(50, y, f"Dodavatel: Můj E-shop s.r.o.")
+        p.drawString(50, y, "Dodavatel: Můj E-shop s.r.o.")
         y -= 20
         p.drawString(
             50,
@@ -358,7 +358,7 @@ def generate_invoice_pdf(order):
             f"IČO: {order.billing_ico or ''}, DIČ: {order.billing_dic or ''}",
         )
     else:
-        p.drawString(50, y, f"Dodavatel: Můj E-shop s.r.o.")
+        p.drawString(50, y, "Dodavatel: Můj E-shop s.r.o.")
         y -= 20
         p.drawString(
             50,
